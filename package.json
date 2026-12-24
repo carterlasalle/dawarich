@@ -1,6 +1,6 @@
 {
   "dependencies": {
-    "@hotwired/turbo-rails": "^7.3.0",
+    "@hotwired/turbo-rails": "^8.0.23",
     "@rails/actiontext": "^8.0.0",
     "leaflet": "^1.9.4",
     "postcss": "^8.4.49",
